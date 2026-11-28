@@ -28,6 +28,7 @@
                 <configuration>
                     <includes>
                         <include>GeminiApi.java</include>
+                        <include>Integrations/NtaApi.java</include>
                     </includes>
                 </configuration>
             </plugin>

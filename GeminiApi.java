@@ -3,8 +3,7 @@ import com.google.genai.types.GenerateContentResponse;
 
 public class GeminiApi {
     public static void main(String[] args) {
-        String prompt = "tell me all of the capital cities in europe (Respond in a normal Text formate rather than .md)";
-
+        String prompt = " Text formate rather than .md)";
         Client client = new Client();
 
         GenerateContentResponse response =
