@@ -9,6 +9,7 @@ import java.net.URI;
 public class NtaApi {
     public static String fetchAlerts() throws IOException {
         String apiKey = System.getenv("NTA_API_KEY");
+        //checking to see if API is set in enviornment variables on computer.
         if (apiKey == null || apiKey.isBlank()) {
             throw new IllegalStateException("NTA_API_KEY environment variable is not set");
         }
