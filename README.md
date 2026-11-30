@@ -1,4 +1,4 @@
-# TransportAgent
+# TransportAgent | [![Presubmit](https://github.com/CoreOdal/TransportAgent/actions/workflows/presubmit.yml/badge.svg)](https://github.com/CoreOdal/TransportAgent/actions/workflows/presubmit.yml)
 
 TransportAgent is an early-stage Java prototype that uses Google's Gemini API to retrieve and summarise public transport information.
 
