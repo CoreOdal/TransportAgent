@@ -1,6 +1,6 @@
 # TransportAgent
 
-TransportAgent is an early-stage Java prototype that uses Google's Gemini API to retrieve and summarize public transport information.
+TransportAgent is an early-stage Java prototype that uses Google's Gemini API to retrieve and summarise public transport information.
 
 ## What it currently does
 
@@ -33,7 +33,7 @@ The goal is to turn TransportAgent into a fully working transport assistant with
 
 - A React web interface.
 - Firebase Authentication for user accounts and login.
-- Firestore for persistence, with PostgreSQL as another possible database option.
+- Firestore for persistence, or PostgreSQL as another possible database option.
 - Multiple specialised agents for tasks such as alerts, route planning, journey updates, and transport data integration.
 - Stored user preferences, saved journeys, chat history, and agent results.
 - A web application suitable for regular use by commuters.
